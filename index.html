@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Registration Form</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h2>Online Registration Form</h2>
+    <form id="registerForm" method="POST" action="submit.php">
+      <label>Full Name:</label>
+      <input type="text" name="fullname" required />
+
+      <label>Email:</label>
+      <input type="email" name="email" required />
+
+      <label>Phone:</label>
+      <input type="text" name="phone" required />
+
+      <label>Course:</label>
+      <select name="course" required>
+        <option value="">Select</option>
+        <option value="B.Tech">B.Tech</option>
+        <option value="BCA">BCA</option>
+        <option value="MCA">MCA</option>
+      </select>
+
+      <label>Gender:</label>
+      <input type="radio" name="gender" value="Male" required /> Male
+      <input type="radio" name="gender" value="Female" /> Female
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+</body>
+</html>
